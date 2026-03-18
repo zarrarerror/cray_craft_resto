@@ -1,0 +1,14 @@
+Place downloaded restaurant images here.
+Naming convention:
+- exterior_1.jpg (front facade - HERO image)
+- interior_1.jpg through interior_10.jpg
+- food_sushi_1.jpg through food_sushi_5.jpg
+- food_rice_blue_pea.jpg (SIGNATURE DISH)
+- food_pizza_pesto.jpg
+- food_pizza_truffle.jpg
+- food_dessert_flowerpot.jpg (Make a Wish dessert)
+- food_dimsum_1.jpg
+- drinks_kokum_cooler.jpg
+- drinks_cocktails.jpg
+
+Image URLs are available in image_references.md
